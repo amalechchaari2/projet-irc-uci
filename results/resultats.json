@@ -1,0 +1,277 @@
+{
+  "exploration": {
+    "lignes": 400,
+    "variables": 24,
+    "classes": {
+      "ckd": 250,
+      "notckd": 150
+    },
+    "doublons": 0,
+    "manquants": {
+      "rbc": 152,
+      "rbcc": 131,
+      "wbcc": 106,
+      "pot": 88,
+      "sod": 87,
+      "pcv": 71,
+      "pc": 65,
+      "hemo": 52,
+      "su": 49,
+      "sg": 47,
+      "al": 46,
+      "bgr": 44,
+      "bu": 19,
+      "sc": 17,
+      "bp": 12,
+      "age": 9,
+      "ba": 4,
+      "pcc": 4,
+      "htn": 2,
+      "dm": 2,
+      "cad": 2,
+      "appet": 1,
+      "pe": 1,
+      "ane": 1,
+      "class": 0
+    }
+  },
+  "retenu": "SVM",
+  "modeles": {
+    "Arbre de décision": {
+      "parametres": {
+        "clf__max_depth": 6,
+        "clf__min_samples_leaf": 1
+      },
+      "cv_f1": 0.9875895242778026,
+      "cv_f1_ecart": 0.007715720499719629,
+      "cv_rappel": 0.99,
+      "test": {
+        "exactitude": 0.975,
+        "precision": 0.9615384615384616,
+        "rappel": 1.0,
+        "specificite": 0.9333333333333333,
+        "f1": 0.9803921568627451,
+        "auc": 0.9666666666666667,
+        "matrice": [
+          [
+            28,
+            2
+          ],
+          [
+            0,
+            50
+          ]
+        ],
+        "rapport": {
+          "notckd": {
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1-score": 0.9655172413793104,
+            "support": 30.0
+          },
+          "ckd": {
+            "precision": 0.9615384615384616,
+            "recall": 1.0,
+            "f1-score": 0.9803921568627451,
+            "support": 50.0
+          },
+          "accuracy": 0.975,
+          "macro avg": {
+            "precision": 0.9807692307692308,
+            "recall": 0.9666666666666667,
+            "f1-score": 0.9729546991210277,
+            "support": 80.0
+          },
+          "weighted avg": {
+            "precision": 0.9759615384615385,
+            "recall": 0.975,
+            "f1-score": 0.9748140635564571,
+            "support": 80.0
+          }
+        }
+      }
+    },
+    "Forêt aléatoire": {
+      "parametres": {
+        "clf__max_depth": 4,
+        "clf__n_estimators": 100
+      },
+      "cv_f1": 0.9925903056498919,
+      "cv_f1_ecart": 0.009804048939747234,
+      "cv_rappel": 0.9949999999999999,
+      "test": {
+        "exactitude": 0.9625,
+        "precision": 0.9607843137254902,
+        "rappel": 0.98,
+        "specificite": 0.9333333333333333,
+        "f1": 0.9702970297029703,
+        "auc": 0.998,
+        "matrice": [
+          [
+            28,
+            2
+          ],
+          [
+            1,
+            49
+          ]
+        ],
+        "rapport": {
+          "notckd": {
+            "precision": 0.9655172413793104,
+            "recall": 0.9333333333333333,
+            "f1-score": 0.9491525423728814,
+            "support": 30.0
+          },
+          "ckd": {
+            "precision": 0.9607843137254902,
+            "recall": 0.98,
+            "f1-score": 0.9702970297029703,
+            "support": 50.0
+          },
+          "accuracy": 0.9625,
+          "macro avg": {
+            "precision": 0.9631507775524003,
+            "recall": 0.9566666666666667,
+            "f1-score": 0.9597247860379259,
+            "support": 80.0
+          },
+          "weighted avg": {
+            "precision": 0.9625591615956728,
+            "recall": 0.9625,
+            "f1-score": 0.9623678469541869,
+            "support": 80.0
+          }
+        }
+      }
+    },
+    "SVM": {
+      "parametres": {
+        "clf__estimator__C": 0.1,
+        "clf__estimator__gamma": "scale"
+      },
+      "cv_f1": 1.0,
+      "cv_f1_ecart": 0.0,
+      "cv_rappel": 1.0,
+      "test": {
+        "exactitude": 0.9875,
+        "precision": 1.0,
+        "rappel": 0.98,
+        "specificite": 1.0,
+        "f1": 0.98989898989899,
+        "auc": 0.9966666666666667,
+        "matrice": [
+          [
+            30,
+            0
+          ],
+          [
+            1,
+            49
+          ]
+        ],
+        "rapport": {
+          "notckd": {
+            "precision": 0.967741935483871,
+            "recall": 1.0,
+            "f1-score": 0.9836065573770492,
+            "support": 30.0
+          },
+          "ckd": {
+            "precision": 1.0,
+            "recall": 0.98,
+            "f1-score": 0.98989898989899,
+            "support": 50.0
+          },
+          "accuracy": 0.9875,
+          "macro avg": {
+            "precision": 0.9838709677419355,
+            "recall": 0.99,
+            "f1-score": 0.9867527736380195,
+            "support": 80.0
+          },
+          "weighted avg": {
+            "precision": 0.9879032258064516,
+            "recall": 0.9875,
+            "f1-score": 0.9875393277032621,
+            "support": 80.0
+          }
+        }
+      }
+    }
+  },
+  "reference": {
+    "exactitude": 0.625,
+    "precision": 0.625,
+    "rappel": 1.0,
+    "specificite": 0.0,
+    "f1": 0.7692307692307693,
+    "auc": 0.5,
+    "matrice": [
+      [
+        0,
+        30
+      ],
+      [
+        0,
+        50
+      ]
+    ],
+    "rapport": {
+      "notckd": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 30.0
+      },
+      "ckd": {
+        "precision": 0.625,
+        "recall": 1.0,
+        "f1-score": 0.7692307692307693,
+        "support": 50.0
+      },
+      "accuracy": 0.625,
+      "macro avg": {
+        "precision": 0.3125,
+        "recall": 0.5,
+        "f1-score": 0.38461538461538464,
+        "support": 80.0
+      },
+      "weighted avg": {
+        "precision": 0.390625,
+        "recall": 0.625,
+        "f1-score": 0.48076923076923084,
+        "support": 80.0
+      }
+    }
+  },
+  "apprentissage": 320,
+  "test": 80,
+  "variables": [
+    "age",
+    "bp",
+    "sg",
+    "al",
+    "su",
+    "rbc",
+    "pc",
+    "pcc",
+    "ba",
+    "bgr",
+    "bu",
+    "sc",
+    "sod",
+    "pot",
+    "hemo",
+    "pcv",
+    "wbcc",
+    "rbcc",
+    "htn",
+    "dm",
+    "cad",
+    "appet",
+    "pe",
+    "ane"
+  ],
+  "graine": 42
+}
